@@ -1,0 +1,4 @@
+Nominal Steady-State stable for 1 month via BioSim: True
+Metabolic Banking (2 year buffer from 3 towers): 1,100,360.96 kcal
+Catastrophic Power Failure Survival Time: 13,755.00 hours
+Thermal Loop Failure Time to Critical (40C): 19 hours
